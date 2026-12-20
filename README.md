@@ -4,6 +4,8 @@ Application Windows 11 (Electron) de surveillance de la mémoire vive, du proces
 
 Interface sombre de style gaming, entièrement en français, séparée en HTML / CSS / JavaScript et configurable par fichiers JSON.
 
+> **Mise à jour à venir** : une correction est en préparation pour un problème de mesure signalé avec certains logiciels Electron. FreeRAM peut afficher jusqu'à **6 Go** utilisés alors que le logiciel n'en consomme réellement qu'environ **1,3 Go**.
+
 > **Honnêteté des mesures** : FreeRAM n'invente aucune valeur. Une température ou une donnée GPU indisponible est affichée « Indisponible ». La mémoire « Disponible » de Windows inclut la mémoire en veille ; elle ne représente donc pas intégralement de la RAM immédiatement récupérable.
 
 ---
